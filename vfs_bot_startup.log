@@ -1,0 +1,12 @@
+2025-08-21 19:48:39,958 - ERROR - Hata detay˝: ERROR: Could not find a version that satisfies the requirement twocaptcha-python>=1.2.0 (from versions: none)
+ERROR: No matching distribution found for twocaptcha-python>=1.2.0
+
+2025-08-21 19:49:08,147 - ERROR - Hata detay˝: ERROR: Could not find a version that satisfies the requirement twocaptcha-python>=1.2.0 (from versions: none)
+ERROR: No matching distribution found for twocaptcha-python>=1.2.0
+
+2025-08-21 19:51:07,167 - ERROR - Hata detay˝: ERROR: Could not find a version that satisfies the requirement twocaptcha-python>=1.2.0 (from versions: none)
+ERROR: No matching distribution found for twocaptcha-python>=1.2.0
+
+2025-08-21 19:54:13,285 - INFO - [KONTROL] ƒ∞lk kurulum kontrol√º...
+2025-08-21 19:54:13,285 - INFO - [BASARILI] Konfig√ºrasyon y√ºklendi
+2025-08-21 19:54:13,285 - ERROR - [HATA] Beklenmeyen hata: EOF when reading a line

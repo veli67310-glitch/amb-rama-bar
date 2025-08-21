@@ -1,0 +1,41 @@
+# VFS Global SMS Bot - Gerekli Paketler
+# Kurulum: pip install -r requirements.txt
+
+# Temel Telegram Bot
+python-telegram-bot>=20.0
+
+# Web Automation  
+selenium>=4.15.0
+undetected-chromedriver>=3.5.0
+webdriver-manager>=4.0.0
+
+# HTTP Requests
+requests>=2.31.0
+aiohttp>=3.8.0
+
+# SMS Handling
+pyserial>=3.5          # GSM modem için
+
+# CAPTCHA Solving (Opsiyonel)
+2captcha-python>=1.1.3
+
+# Image Processing (Opsiyonel)
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Utilities
+fake-useragent>=1.4.0
+python-dateutil>=2.8.2
+colorama>=0.4.6
+
+# Chrome & Edge WebDriver yönetimi
+chromedriver-autoinstaller>=0.6.0
+
+# Windows compatibility (opsiyonel)
+pywin32>=300; sys_platform == "win32"
+
+# Additional dependencies
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+urllib3>=2.0.0
+psutil>=5.9.0

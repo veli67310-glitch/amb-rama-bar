@@ -1,0 +1,80 @@
+{
+    "telegram": {
+        "bot_token": "8425783111:AAE-KxdnT1N1geNazz0f5VnG6KIqbFujld0",
+        "admin_chat_id": "5479510218",
+        "allowed_users": []
+    },
+    "vfs_settings": {
+        "base_url": "https://visa.vfsglobal.com/bgr/tr/",
+        "appointment_url": "https://visa.vfsglobal.com/bgr/tr/appointment",
+        "login_url": "https://visa.vfsglobal.com/bgr/tr/login",
+        "visa_type": "tourist",
+        "visa_category": "short_stay",
+        "processing_location": "sofia",
+        "appointment_type": "individual",
+        "preferred_times": [
+            "09:00",
+            "10:00",
+            "11:00",
+            "14:00",
+            "15:00"
+        ]
+    },
+    "user_credentials": {
+        "email": "your_vfs_email@example.com",
+        "password": "your_vfs_password"
+    },
+    "automation": {
+        "check_interval": 60,
+        "max_attempts": 1000,
+        "headless_mode": true,
+        "notification_enabled": true,
+        "anti_detection_enabled": true,
+        "turnstile_auto_solve": true,
+        "recaptcha_auto_solve": true
+    },
+    "captcha_api_key": "",
+    "captcha_settings": {
+        "turnstile_enabled": true,
+        "recaptcha_v2_enabled": true,
+        "recaptcha_v3_enabled": true,
+        "image_captcha_enabled": true,
+        "auto_retry_failed": true,
+        "max_solve_time": 120,
+        "min_score_v3": 0.3
+    },
+    "sms_config": {
+        "sms_method": "manual",
+        "phone_number": "+90555XXXXXXX",
+        "email_config": {
+            "server": "imap.gmail.com",
+            "username": "",
+            "password": "",
+            "port": 993
+        },
+        "gsm_config": {
+            "port": "COM3",
+            "baudrate": 9600
+        },
+        "android_config": {
+            "api_url": "http://192.168.1.100:8080",
+            "api_key": ""
+        },
+        "webhook_config": {
+            "url": "",
+            "api_key": ""
+        },
+        "api_service_config": {
+            "type": "sms-activate",
+            "api_key": ""
+        }
+    },
+    "form_data": {
+        "first_name": "Your_First_Name",
+        "last_name": "Your_Last_Name",
+        "phone": "+90555XXXXXXX",
+        "date_of_birth": "01/01/1990",
+        "passport_number": "U12345678",
+        "nationality": "Turkish"
+    }
+}

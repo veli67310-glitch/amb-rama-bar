@@ -1,0 +1,50 @@
+2025-08-21 19:56:22,481 - INFO - 🚀 VFS Global Bot sistem testleri başlatılıyor...
+2025-08-21 19:56:22,481 - INFO - 📦 Import testleri başlatılıyor...
+2025-08-21 19:56:22,481 - INFO - ✅ selenium - BAŞARILI
+2025-08-21 19:56:22,545 - INFO - ✅ requests - BAŞARILI
+2025-08-21 19:56:22,558 - INFO - ✅ asyncio - BAŞARILI
+2025-08-21 19:56:22,558 - INFO - ✅ json - BAŞARILI
+2025-08-21 19:56:22,558 - INFO - ✅ logging - BAŞARILI
+2025-08-21 19:56:22,810 - INFO - ✅ telegram - BAŞARILI
+2025-08-21 19:56:22,810 - INFO - ✅ concurrent.futures - BAŞARILI
+2025-08-21 19:56:22,810 - WARNING - ⚠️ pyserial - YOK (opsiyonel)
+2025-08-21 19:56:22,810 - INFO - ✅ imaplib - BAŞARILI (opsiyonel)
+2025-08-21 19:56:22,810 - INFO - ✅ email - BAŞARILI (opsiyonel)
+2025-08-21 19:56:22,810 - INFO - ✅ twocaptcha - BAŞARILI (opsiyonel)
+2025-08-21 19:56:22,999 - INFO - ✅ undetected_chromedriver - BAŞARILI (opsiyonel)
+2025-08-21 19:56:22,999 - INFO - ✅ webdriver_manager - BAŞARILI (opsiyonel)
+2025-08-21 19:56:22,999 - INFO - 🔧 Yerel modüller test ediliyor...
+2025-08-21 19:56:23,015 - INFO - ✅ sms_auto_handler.py - Başarıyla yüklendi
+2025-08-21 19:56:23,021 - INFO - ✅ vfs_sms_integration.py - Başarıyla yüklendi
+2025-08-21 19:56:23,032 - INFO - ✅ vfsedge.py - Başarıyla yüklendi
+2025-08-21 19:56:23,094 - ERROR - ❌ vfs_telegram_bot.py - Hata: No module named 'edge_multi_tab_bot'
+2025-08-21 19:56:23,094 - INFO - ⚙️ Konfigürasyon dosyaları test ediliyor...
+2025-08-21 19:56:23,094 - INFO - ✅ vfs_telegram_config.json - Geçerli JSON formatı
+2025-08-21 19:56:23,094 - INFO - ✅ requirements.txt - Dosya mevcut
+2025-08-21 19:56:23,094 - INFO - 💻 Sistem uyumluluğu test ediliyor...
+2025-08-21 19:56:23,094 - INFO - ✅ Python Version: 3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]
+2025-08-21 19:56:23,094 - INFO - ✅ Platform: win32
+2025-08-21 19:56:23,094 - INFO - ✅ Windows uyumluluğu aktif
+2025-08-21 19:56:23,094 - INFO - ✅ RAM: 15GB
+2025-08-21 19:56:23,094 - INFO - 🌐 WebDriver test ediliyor...
+2025-08-21 19:56:23,109 - INFO - ====== WebDriver manager ======
+2025-08-21 19:56:23,663 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 19:56:24,195 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 19:56:24,464 - INFO - There is no [win64] chromedriver "139.0.7258.138" for browser google-chrome "139.0.7258" in cache
+2025-08-21 19:56:24,464 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 19:56:25,309 - INFO - WebDriver version 139.0.7258.138 selected
+2025-08-21 19:56:25,309 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-21 19:56:25,309 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-21 19:56:25,712 - INFO - Driver downloading response is 200
+2025-08-21 19:56:32,029 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 19:56:33,530 - INFO - Driver has been saved in cache [C:\Users\velib\.wdm\drivers\chromedriver\win64\139.0.7258.138]
+2025-08-21 19:56:33,554 - ERROR - ❌ Chrome WebDriver hatası: [WinError 193] %1 geçerli bir Win32 uygulaması değil
+2025-08-21 19:56:33,554 - INFO - ====== WebDriver manager ======
+2025-08-21 19:56:34,129 - INFO - Get LATEST edgedriver version for Edge 139.0.3405
+2025-08-21 19:56:34,241 - ERROR - ❌ Edge WebDriver hatası: Could not reach host. Are you offline?
+2025-08-21 19:56:34,241 - INFO - 📱 SMS Handler'ları test ediliyor...
+2025-08-21 19:56:34,241 - INFO - ✅ SMS Handler başlatıldı
+2025-08-21 19:56:34,241 - INFO - ✅ Email SMS desteği mevcut
+2025-08-21 19:56:34,241 - WARNING - ⚠️ GSM Modem desteği yok (opsiyonel)
+2025-08-21 19:56:34,241 - INFO - 📊 Test raporu oluşturuluyor...
+2025-08-21 19:56:34,257 - INFO - 📊 Test raporu 'test_report.txt' dosyasına kaydedildi
